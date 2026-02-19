@@ -1,0 +1,9 @@
+data/
+donnees/
+models/
+__pycache__/
+*.pyc
+*.pkl
+*.joblib
+*.pt
+*.onnx
